@@ -1,0 +1,82 @@
+* { box-sizing: border-box; }
+
+body {
+    background-color: #101827;
+    color: white;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding: 30px 16px;
+    margin: 0;
+}
+
+h1, h2 { color: #a3ff12; }
+h1 { font-size: 2rem; }
+header p { color: #e2e8f0; }
+
+.painel, .curiosidade {
+    background-color: #1e293b;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 12px;
+    max-width: 600px;
+    text-align: left;
+}
+
+.painel h2 { font-size: 20px; margin-top: 0; }
+
+label {
+    display: block;
+    margin: 12px 0 7px;
+    font-weight: bold;
+    color: #e2e8f0;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #64748b;
+    border-radius: 8px;
+    background-color: #0f172a;
+    color: white;
+    font: inherit;
+}
+
+textarea { resize: vertical; }
+
+.linha { display: flex; gap: 10px; }
+
+button {
+    background-color: #a3ff12;
+    color: #101827;
+    border: none;
+    border-radius: 8px;
+    padding: 12px 18px;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+button:hover { background-color: #8bd900; }
+
+.curiosidade { padding: 18px; }
+
+summary {
+    color: #a3ff12;
+    font-weight: bold;
+    cursor: pointer;
+    padding: 10px;
+}
+
+details p {
+    color: #e2e8f0;
+    line-height: 1.6;
+    padding: 10px;
+}
+
+.mensagem { color: #a3ff12; line-height: 1.5; }
+footer { color: #94a3b8; margin-top: 30px; font-size: 14px; }
+
+@media (max-width: 480px) {
+    .linha { flex-direction: column; }
+    button { width: 100%; }
+}
